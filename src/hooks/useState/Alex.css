@@ -1,0 +1,63 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Center content in the page */
+.center {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;     
+  justify-content: center;  
+  height:100vh;
+  width:100vh;
+  background-color:blanchedalmond;
+}
+
+/* Counter number */
+.center h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.center button {
+  margin: 8px;
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  transition: background 0.10s ease;
+}
+
+
+button.increase {
+  background-color: #22c55e;
+}
+button.increase:hover {
+  background-color:chocolate;
+  color: aliceblue;
+}
+
+
+button.decrease {
+  background-color: #ef4444;
+}
+button.decrease:hover {
+  background-color:blueviolet;
+  color: antiquewhite;
+}
+
+
+button.Reset {
+  background-color:aquamarine;
+  color: #333;
+}
+button.Reset:hover {
+  background-color: #2563eb;
+  color: blanchedalmond;
+}
+
+
